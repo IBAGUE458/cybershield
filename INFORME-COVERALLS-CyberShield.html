@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'"><title>Informe Coveralls CyberShield</title>
+<style>:root{--bg:#f6f8fc;--s:#fff;--b:#d8deea;--t:#0f172a;--t2:#334155;--m:#64748b;--c:#0e7490;--ok:#047857;--ko:#be123c;--av:#b45309;--hl:#ecfeff}
+@media (prefers-color-scheme: dark){:root{--bg:#070b14;--s:#111a2e;--b:#1f2c47;--t:#e8eefc;--t2:#b4c0da;--m:#8492b0;--c:#22d3ee;--ok:#10b981;--ko:#f43f5e;--av:#f59e0b;--hl:#0b2530}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}main{max-width:1120px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:1.75rem;margin:0 0 6px;line-height:1.2}h2{font-size:1.25rem;margin:38px 0 10px;border-bottom:2px solid var(--b);padding-bottom:6px}h3{font-size:1.02rem;margin:20px 0 6px}p,li{color:var(--t2)}small{color:var(--m)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}.kpi{background:var(--s);border:1px solid var(--b);border-radius:12px;padding:14px}.kpi small{display:block}.kpi b{font:700 1.4rem ui-monospace,Menlo,Consolas,monospace}.kpi span{display:block;font-size:.8rem;color:var(--m)}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;background:var(--s);font-size:.88rem}th,td{border:1px solid var(--b);padding:7px 9px;text-align:left;vertical-align:top}th{color:var(--c)}tr.fallo td{background:var(--hl)}
+.ok{color:var(--ok);font-weight:700}.ko{color:var(--ko);font-weight:700}.mu{color:var(--m)}a{color:var(--c)}code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;word-break:break-all}
+.tarjeta{background:var(--s);border:1px solid var(--b);border-radius:12px;padding:16px;margin:12px 0}.nota{background:var(--s);border-left:5px solid var(--c);padding:12px 16px;border-radius:0 12px 12px 0;margin:14px 0}
+.veredicto{background:var(--s);border:2px solid var(--ok);border-radius:14px;padding:16px 20px;margin:16px 0}.flujo{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;background:var(--s);border:1px solid var(--b);border-radius:12px;padding:14px;overflow-x:auto;white-space:pre}
+dl{display:grid;grid-template-columns:minmax(150px,220px) 1fr;background:var(--s);border:1px solid var(--b);border-radius:12px;overflow:hidden;margin:0}dt,dd{margin:0;padding:10px 14px;border-bottom:1px solid var(--b)}dt{font-weight:700;color:var(--c)}dd{color:var(--t2)}
+@media (max-width:640px){dl{grid-template-columns:1fr}dt{border-bottom:0;padding-bottom:0}}
+figure{margin:12px 0}figcaption{font-size:.88rem;color:var(--t2);margin-bottom:4px}svg{width:100%;height:auto;display:block}svg .eje{stroke:var(--b)}svg .lbl{fill:var(--m);font-size:11px}</style></head><body><main>
+
+<h1>Informe de cobertura de código con Coveralls · CyberShield</h1>
+<p>Repositorio <a href="https://github.com/IBAGUE458/cybershield">github.com/IBAGUE458/cybershield</a> · panel en <a href="https://coveralls.io/github/IBAGUE458/cybershield">https://coveralls.io/github/IBAGUE458/cybershield</a><br>
+<small>Datos obtenidos de la API pública de Coveralls y de los registros de GitHub Actions el 30/11/26, 0:24 UTC.</small></p>
+
+<div class="veredicto"><b class="ok">Resultado: cobertura del 97,23 % según Coveralls, con todas las pruebas superadas.</b>
+<p style="margin:6px 0 0">Coveralls recibió <b>6 builds</b> desde GitHub Actions, uno por cada <code>push</code> a <code>main</code>, y en todos se superaron las 159 pruebas (0 fallidas). La cobertura pasó del <b>97,10 %</b> al <b>97,23 %</b>. El código del juego (<code>src/cybershield.js</code>) está cubierto al <b>99,6 %</b> y el servidor (<code>servidor.js</code>) al <b>88,5 %</b>.</p></div>
+
+<div class="kpis">
+<div class="kpi"><small>Cobertura Coveralls</small><b class="ok">97,23 %</b><span>líneas + ramas combinadas</span></div>
+<div class="kpi"><small>Líneas cubiertas</small><b>1921 / 1959</b><span>98,06 %</span></div>
+<div class="kpi"><small>Ramas cubiertas</small><b>569 / 602</b><span>94,52 %</span></div>
+<div class="kpi"><small>Builds en Coveralls</small><b>6</b><span>+1 rechazado (repo privado)</span></div>
+<div class="kpi"><small>Pruebas por build</small><b class="ok">159/161</b><span>2 omitidas · 0 fallidas</span></div>
+</div>
+
+<h2>1. Qué es la cobertura de código y qué hace Coveralls</h2>
+<p>La <b>cobertura de código</b> mide qué parte del código se ejecuta mientras pasan las pruebas automáticas. Si una línea nunca se ejecuta en ninguna prueba, un fallo en ella pasaría desapercibido. <b>Coveralls</b> es un servicio en la nube que <b>recibe</b> el informe de cobertura en cada cambio, guarda el historial, muestra cada archivo línea a línea (verde = probada, rojo = sin probar) y genera la insignia del README. Coveralls no ejecuta las pruebas: solo recibe y analiza el resultado.</p>
+<div class="flujo">git push a GitHub
+   │
+   ▼
+GitHub Actions (.github/workflows/cobertura.yml)
+   1. instala Node.js 22, dependencias y Chromium
+   2. npm run cobertura → 27 suites de pruebas midiendo la cobertura
+        · servidor.js        → c8 (V8 de Node.js)
+        · src/cybershield.js → V8 de Chromium vía Playwright, atribuido línea a línea al archivo fuente
+   3. genera coverage/lcov.info
+   4. coverallsapp/github-action@v2 sube lcov.info a Coveralls
+   │
+   ▼
+Coveralls: porcentaje, historial, detalle por archivo e insignia</div>
+
+<h2>2. Cómo calcula Coveralls el porcentaje</h2>
+<p>Coveralls da <b>un único número</b> que combina líneas y ramas. Por eso no coincide con el porcentaje de líneas que muestra el comando local:</p>
+<div class="tw"><table><tr><th>Medida</th><th>Cálculo (último build)</th><th>Resultado</th></tr>
+<tr><td>Solo líneas (comando local <code>npm run cobertura</code>)</td><td>1921 ÷ 1959</td><td>98,06 %</td></tr>
+<tr><td>Solo ramas</td><td>569 ÷ 602</td><td>94,52 %</td></tr>
+<tr><td><b>Coveralls (líneas + ramas)</b></td><td>(1921 + 569) ÷ (1959 + 602)</td><td><b>97,23 %</b></td></tr></table></div>
+<div class="nota">Calculando la cobertura combinada con el <code>lcov.info</code> generado en local sale exactamente el mismo 97,23 %: el informe local y Coveralls coinciden. Una <b>rama</b> es cada camino posible de una decisión (los dos lados de un <code>if</code>, de un <code>? :</code> o de un <code>||</code>). Es la medida más exigente, porque obliga a probar también el camino "raro".</div>
+
+<h2>3. Historial de builds</h2>
+<figure><figcaption>Cobertura registrada por Coveralls en cada build (eje vertical ampliado entre 96,9 % y 97,4 %)</figcaption>
+<svg viewBox="0 0 760 200" role="img" aria-label="Evolución de la cobertura"><line x1="46" y1="170" x2="740" y2="170" class="eje"/>
+<text x="4" y="24" class="lbl">97,4 %</text><text x="4" y="174" class="lbl">96,9 %</text>
+<polyline fill="none" stroke="#10b981" stroke-width="2" points="46.0,110.6 184.8,111.0 323.6,71.7 462.4,72.4 601.2,70.7 740.0,71.7"/><circle cx="46.0" cy="110.6" r="4" fill="#10b981"/><text x="46.0" y="101.6" class="lbl" text-anchor="middle">97,10</text>
+<text x="46.0" y="190" class="lbl" text-anchor="middle">cdf4e79</text><circle cx="184.8" cy="111.0" r="4" fill="#10b981"/><text x="184.8" y="102.0" class="lbl" text-anchor="middle">97,10</text>
+<text x="184.8" y="190" class="lbl" text-anchor="middle">c49ee9b</text><circle cx="323.6" cy="71.7" r="4" fill="#10b981"/><text x="323.6" y="62.7" class="lbl" text-anchor="middle">97,23</text>
+<text x="323.6" y="190" class="lbl" text-anchor="middle">267f93d</text><circle cx="462.4" cy="72.4" r="4" fill="#10b981"/><text x="462.4" y="63.4" class="lbl" text-anchor="middle">97,23</text>
+<text x="462.4" y="190" class="lbl" text-anchor="middle">9e39b7d</text><circle cx="601.2" cy="70.7" r="4" fill="#10b981"/><text x="601.2" y="61.7" class="lbl" text-anchor="middle">97,23</text>
+<text x="601.2" y="190" class="lbl" text-anchor="middle">cfd370c</text><circle cx="740.0" cy="71.7" r="4" fill="#10b981"/><text x="740.0" y="62.7" class="lbl" text-anchor="middle">97,23</text>
+<text x="740.0" y="190" class="lbl" text-anchor="middle">5bcf7a6</text></svg></figure>
+<div class="tw"><table><tr><th>Fecha</th><th>Commit</th><th>Cambio subido</th><th>Cobertura</th><th>Variación</th><th>Pruebas</th><th>Enlaces</th></tr><tr><td>27/11/26, 20:49 UTC</td><td><code>5bcf7a6</code></td><td>Informe de observabilidad New Relic (OpenTelemetry) con prueba k6</td>
+<td><b>97,23 %</b></td><td class="mu">-0,003</td>
+<td>159 / 161 <small>(2 omitidas)</small></td>
+<td><a href="https://coveralls.io/builds/83333794">Coveralls</a> · <a href="https://github.com/IBAGUE458/cybershield/actions/runs/46065840818">Actions</a></td></tr><tr><td>27/11/26, 20:11 UTC</td><td><code>cfd370c</code></td><td>Diagnóstico de claves y región de New Relic</td>
+<td><b>97,23 %</b></td><td class="ok">+0,006</td>
+<td>159 / 161 <small>(2 omitidas)</small></td>
+<td><a href="https://coveralls.io/builds/83333378">Coveralls</a> · <a href="https://github.com/IBAGUE458/cybershield/actions/runs/46061471276">Actions</a></td></tr><tr><td>27/11/26, 20:04 UTC</td><td><code>9e39b7d</code></td><td>Lanzador de New Relic: avisar y detenerse si falta Node.js</td>
+<td><b>97,23 %</b></td><td class="mu">-0,003</td>
+<td>159 / 161 <small>(2 omitidas)</small></td>
+<td><a href="https://coveralls.io/builds/83333302">Coveralls</a> · <a href="https://github.com/IBAGUE458/cybershield/actions/runs/46060641462">Actions</a></td></tr><tr><td>27/11/26, 19:41 UTC</td><td><code>267f93d</code></td><td>Observabilidad con New Relic (OpenTelemetry) y cobertura de la telemetría</td>
+<td><b>97,23 %</b></td><td class="ok">+0,100</td>
+<td>159 / 161 <small>(2 omitidas)</small></td>
+<td><a href="https://coveralls.io/builds/83332987">Coveralls</a> · <a href="https://github.com/IBAGUE458/cybershield/actions/runs/46058074062">Actions</a></td></tr><tr><td>27/11/26, 14:27 UTC</td><td><code>c49ee9b</code></td><td>Añadir insignias de GitHub Actions y Coveralls al README</td>
+<td><b>97,10 %</b></td><td class="mu">-0,001</td>
+<td>158 / 160 <small>(2 omitidas)</small></td>
+<td><a href="https://coveralls.io/builds/83328074">Coveralls</a> · <a href="https://github.com/IBAGUE458/cybershield/actions/runs/46015625364">Actions</a></td></tr><tr><td>27/11/26, 14:23 UTC</td><td><code>cdf4e79</code></td><td>Ocultar identificadores de la organización de Snyk en los resultados</td>
+<td><b>97,10 %</b></td><td class="ok">primer build</td>
+<td>158 / 160 <small>(2 omitidas)</small></td>
+<td><a href="https://coveralls.io/builds/83328006">Coveralls</a> · <a href="https://github.com/IBAGUE458/cybershield/actions/runs/46014964954">Actions</a></td></tr><tr class="fallo"><td>27/11/26, 14:12 UTC</td><td><code>8e6d658</code></td><td>CyberShield: escape room de ciberseguridad con pruebas, seguridad y cobertura</td><td colspan="2" class="ko">No subido</td><td>158 / 160 <small>(2 omitidas)</small></td><td><a href="https://github.com/IBAGUE458/cybershield/actions/runs/46013880657">Actions</a></td></tr></table></div>
+<h3>Qué quiere decir</h3>
+<ul>
+<li><b>Primer intento rechazado:</b> el repositorio era privado y Coveralls solo es gratuito para repositorios públicos. Las pruebas pasaron igualmente (158/160); solo falló la subida. Al hacer público el repositorio, el siguiente <code>push</code> se subió sin problemas.</li>
+<li><b>Subida del 97,10 % al 97,23 %</b> en el commit de New Relic: se añadió una prueba que arranca el servidor con telemetría y le envía tráfico. Eso ejecutó código del servidor que antes no se probaba: <code>servidor.js</code> pasó del 86,3 % al 88,5 %.</li>
+<li><b>Variaciones de ±0,003–0,006 %:</b> son normales. Unas pocas ramas dependen del ritmo de las peticiones (el limitador anti-DoS o el retardo del event loop) y pueden ejecutarse o no según la velocidad de la máquina de GitHub. Equivalen a 1 rama de 602.</li>
+<li><b>Los commits de documentación no cambian la cobertura</b>: el código medido es el mismo.</li>
+</ul>
+
+<h2>4. Cobertura por archivo (último build)</h2>
+<div class="tw"><table><tr><th>Archivo</th><th>Líneas relevantes</th><th>Cubiertas</th><th>Sin cubrir</th><th>Ramas cubiertas</th><th>Cobertura Coveralls</th></tr><tr><td><code>servidor.js</code></td><td>395</td><td>362</td><td>33</td>
+<td>121 / 151</td><td><b>88,46 %</b></td></tr><tr><td><code>src/cybershield.js</code></td><td>1564</td><td>1559</td><td>5</td>
+<td>448 / 451</td><td><b>99,60 %</b></td></tr></table></div>
+<p><b>Qué quiere decir:</b> <code>src/cybershield.js</code> es toda la lógica del juego (preguntas, puntuación, pistas, cronómetro, guardado, informe…) y casi todo está probado: solo quedan 5 líneas sin ejecutar: código defensivo para casos que no ocurren en un navegador moderno y la sincronización entre pestañas, que no se mide. <code>servidor.js</code> tiene más huecos porque algunas funciones solo se usan en las pruebas de rendimiento (k6/JMeter), que no se miden en la cobertura.</p>
+<p><small>"Líneas relevantes" son las líneas con código ejecutable: no cuentan los comentarios ni las líneas en blanco.</small></p>
+
+<h2>5. Qué queda sin cubrir y cómo mejorarlo</h2>
+<h3><code>src/cybershield.js</code> · 5 líneas sin cubrir</h3>
+<div class="tw"><table><tr><th>Líneas</th><th>Nº</th><th>Código (primera línea)</th><th>Qué es y por qué no se ejecuta</th><th>Cómo cubrirlo</th></tr><tr><td><code>710–711</code></td><td>2</td><td><code>return Math.floor(Math.random() * max);</code></td><td>Respaldo con Math.random si el navegador no tuviera crypto.getRandomValues (todos los navegadores modernos lo tienen).</td><td>Se puede eliminar el respaldo o simularlo en una prueba.</td></tr><tr><td><code>1111</code></td><td>1</td><td><code>return null;</code></td><td>Tipo de contexto de pregunta desconocido (todas las preguntas tienen un tipo válido).</td><td>Código defensivo; no hace falta probarlo.</td></tr><tr><td><code>1205</code></td><td>1</td><td><code>return null;</code></td><td>Tipo de respuesta desconocido (no existe en el banco de preguntas).</td><td>Código defensivo; no hace falta probarlo.</td></tr><tr><td><code>1555</code></td><td>1</td><td><code>if (e.key === STORAGE_KEY) { state = Store.load(); if (session.view !== 'mission') showView(session.view); }</code></td><td>Sincronización entre pestañas: ocurre en una segunda pestaña que no se mide.</td><td>Medir también la cobertura de la segunda pestaña en la suite 23.</td></tr></table></div><h3><code>servidor.js</code> · 33 líneas sin cubrir</h3>
+<div class="tw"><table><tr><th>Líneas</th><th>Nº</th><th>Código (primera línea)</th><th>Qué es y por qué no se ejecuta</th><th>Cómo cubrirlo</th></tr><tr><td><code>66–67</code></td><td>2</td><td><code>cache.html = null;</code></td><td>Error al leer CyberShield.html del disco (el archivo existe siempre en las pruebas).</td><td>Probar arrancando el servidor sin el archivo.</td></tr><tr><td><code>161–172</code></td><td>7</td><td><code>const o = lista.slice().sort((a, b) =&gt; a - b);</code></td><td>Cálculo de percentiles y conteo de errores del resumen interno, solo cuando ya hay peticiones registradas.</td><td>Hacer peticiones antes de pedir el resumen en la prueba del event loop.</td></tr><tr><td><code>216–231</code></td><td>16</td><td><code>function panelHtml(m) {</code></td><td>El panel HTML /observabilidad. Se prueba con k6 y JMeter, pero ninguna de las 27 suites lo visita.</td><td>Añadir una prueba que pida /observabilidad y compruebe el panel.</td></tr><tr><td><code>283–285</code></td><td>3</td><td><code>const linea = JSON.stringify(obj);</code></td><td>Escritura de logs en consola o en archivo (las pruebas arrancan el servidor sin logs).</td><td>Probar el servidor con la opción logFile.</td></tr><tr><td><code>335–337</code></td><td>3</td><td><code>log({ ts: new Date().toISOString(), nivel: 'error', id, mensaje: 'No se pudo leer CyberShield.html' }, ctx);</code></td><td>Error 500 cuando el HTML no está disponible.</td><td>Igual que las líneas 66–67.</td></tr><tr><td><code>350–351</code></td><td>2</td><td><code>return responder(200, { ...base, 'Content-Security-Policy': &quot;default-src 'none'; style-src 'unsafe-inline'; fr</code></td><td>Respuesta del panel /observabilidad (misma causa que las líneas 216–231).</td><td>Igual que las líneas 216–231.</td></tr></table></div>
+<div class="nota"><b>Recomendación principal:</b> añadir una prueba automática que visite <code>/observabilidad</code> y arranque el servidor con logs a archivo. Con eso, <code>servidor.js</code> pasaría aproximadamente del 88 % al 95 %, y la cobertura total de Coveralls superaría el 98 %.</div>
+
+<h2>6. Umbrales y garantías</h2>
+<ul>
+<li>El comando <code>npm run cobertura</code> <b>falla</b> si las líneas o las funciones bajan del 80 %, o las ramas del 70 %. Así una bajada importante de cobertura rompe el build en GitHub Actions.</li>
+<li>Se <b>descartan</b> las mediciones incompletas del navegador: la primera versión daba un 100 % falso porque el conversor contaba como ejecutadas las líneas sin datos.</li>
+<li>La insignia del README (<i>coverage 97 %</i>) se actualiza sola en cada <code>push</code>.</li>
+</ul>
+
+<h2>7. Glosario</h2>
+<dl>
+<dt>Cobertura de líneas</dt><dd>Porcentaje de líneas ejecutables que se ejecutaron al menos una vez durante las pruebas.</dd>
+<dt>Cobertura de ramas</dt><dd>Porcentaje de caminos de decisión recorridos (cada lado de un if, de un ?: o de un ||).</dd>
+<dt>Build</dt><dd>Cada envío de cobertura a Coveralls. Aquí, uno por cada push a la rama main.</dd>
+<dt>Variación (coverage change)</dt><dd>Diferencia de cobertura respecto al build anterior.</dd>
+<dt>LCOV (lcov.info)</dt><dd>Formato estándar de texto con la cobertura línea a línea y rama a rama. Es lo que se sube a Coveralls.</dd>
+<dt>c8 / V8</dt><dd>V8 es el motor de JavaScript de Chrome y Node.js, que mide qué código se ejecuta. c8 es la herramienta que recoge esa medición en Node.js.</dd>
+<dt>GitHub Actions</dt><dd>El servicio de GitHub que ejecuta automáticamente las pruebas y la subida a Coveralls en cada cambio.</dd>
+</dl>
+
+<h2>8. Cómo verlo y repetirlo</h2>
+<ol><li>Panel de Coveralls: <a href="https://coveralls.io/github/IBAGUE458/cybershield">https://coveralls.io/github/IBAGUE458/cybershield</a>. Pulsa un archivo para verlo línea a línea.</li>
+<li>Ejecuciones: pestaña <b>Actions</b> del repositorio. Cada una incluye el artefacto descargable <i>informe-cobertura</i> con el informe HTML.</li>
+<li>En tu PC: <code>npm run cobertura</code> y abre <code>coverage/index.html</code>.</li>
+<li>Regenerar este informe: <code>node herramientas/informe-coveralls.js</code>.</li></ol>
+</main></body></html>

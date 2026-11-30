@@ -1,0 +1,309 @@
+{
+  "obtenido": "2026-11-30T00:24:35.872Z",
+  "repositorio": "IBAGUE458/cybershield",
+  "paginaCoveralls": "https://coveralls.io/github/IBAGUE458/cybershield",
+  "builds": [
+    {
+      "id": 83333794,
+      "url": "https://coveralls.io/builds/83333794",
+      "run": "https://github.com/IBAGUE458/cybershield/actions/runs/46065840818",
+      "runId": "46065840818",
+      "commit": "5bcf7a6f501114452c6875d9600b98b4e858219b",
+      "mensaje": "Informe de observabilidad New Relic (OpenTelemetry) con prueba k6",
+      "fecha": "2026-11-27T20:49:46Z",
+      "rama": "main",
+      "pct": 97.22764545099571,
+      "cambio": -0.003,
+      "lineas": [
+        1921,
+        1959
+      ],
+      "ramas": [
+        569,
+        602
+      ],
+      "archivos": [
+        {
+          "nombre": "servidor.js",
+          "lineas": 395,
+          "cubiertas": 362,
+          "sinCubrir": 33,
+          "ramasCubiertas": 121,
+          "ramasSinCubrir": 30,
+          "pct": 88.46153846153847
+        },
+        {
+          "nombre": "src/cybershield.js",
+          "lineas": 1564,
+          "cubiertas": 1559,
+          "sinCubrir": 5,
+          "ramasCubiertas": 448,
+          "ramasSinCubrir": 3,
+          "pct": 99.6029776674938
+        }
+      ],
+      "pruebas": {
+        "total": 161,
+        "superadas": 159,
+        "fallidas": 0,
+        "omitidas": 2
+      },
+      "localLineas": 98.06,
+      "localRamas": 94.51,
+      "localFunciones": 98.94
+    },
+    {
+      "id": 83333378,
+      "url": "https://coveralls.io/builds/83333378",
+      "run": "https://github.com/IBAGUE458/cybershield/actions/runs/46061471276",
+      "runId": "46061471276",
+      "commit": "cfd370cf69ccf43547f742a81639e6e0e5573065",
+      "mensaje": "Diagnóstico de claves y región de New Relic",
+      "fecha": "2026-11-27T20:11:30Z",
+      "rama": "main",
+      "pct": 97.23088923556942,
+      "cambio": 0.006,
+      "lineas": [
+        1921,
+        1959
+      ],
+      "ramas": [
+        572,
+        605
+      ],
+      "archivos": [
+        {
+          "nombre": "servidor.js",
+          "lineas": 395,
+          "cubiertas": 362,
+          "sinCubrir": 33,
+          "ramasCubiertas": 121,
+          "ramasSinCubrir": 30,
+          "pct": 88.46153846153847
+        },
+        {
+          "nombre": "src/cybershield.js",
+          "lineas": 1564,
+          "cubiertas": 1559,
+          "sinCubrir": 5,
+          "ramasCubiertas": 451,
+          "ramasSinCubrir": 3,
+          "pct": 99.60356788899901
+        }
+      ],
+      "pruebas": {
+        "total": 161,
+        "superadas": 159,
+        "fallidas": 0,
+        "omitidas": 2
+      },
+      "localLineas": 98.06,
+      "localRamas": 94.54,
+      "localFunciones": 98.94
+    },
+    {
+      "id": 83333302,
+      "url": "https://coveralls.io/builds/83333302",
+      "run": "https://github.com/IBAGUE458/cybershield/actions/runs/46060641462",
+      "runId": "46060641462",
+      "commit": "9e39b7ddc6020c8aefe578bfe253356c912d2c51",
+      "mensaje": "Lanzador de New Relic: avisar y detenerse si falta Node.js",
+      "fecha": "2026-11-27T20:04:24Z",
+      "rama": "main",
+      "pct": 97.2254787026182,
+      "cambio": -0.003,
+      "lineas": [
+        1921,
+        1959
+      ],
+      "ramas": [
+        567,
+        600
+      ],
+      "archivos": [
+        {
+          "nombre": "servidor.js",
+          "lineas": 395,
+          "cubiertas": 362,
+          "sinCubrir": 33,
+          "ramasCubiertas": 121,
+          "ramasSinCubrir": 30,
+          "pct": 88.46153846153847
+        },
+        {
+          "nombre": "src/cybershield.js",
+          "lineas": 1564,
+          "cubiertas": 1559,
+          "sinCubrir": 5,
+          "ramasCubiertas": 446,
+          "ramasSinCubrir": 3,
+          "pct": 99.60258320914059
+        }
+      ],
+      "pruebas": {
+        "total": 161,
+        "superadas": 159,
+        "fallidas": 0,
+        "omitidas": 2
+      },
+      "localLineas": 98.06,
+      "localRamas": 94.5,
+      "localFunciones": 98.94
+    },
+    {
+      "id": 83332987,
+      "url": "https://coveralls.io/builds/83332987",
+      "run": "https://github.com/IBAGUE458/cybershield/actions/runs/46058074062",
+      "runId": "46058074062",
+      "commit": "267f93d5673f3f9de832103d49f4c1bf4d938d3e",
+      "mensaje": "Observabilidad con New Relic (OpenTelemetry) y cobertura de la telemetría",
+      "fecha": "2026-11-27T19:41:54Z",
+      "rama": "main",
+      "pct": 97.22764545099571,
+      "cambio": 0.1,
+      "lineas": [
+        1921,
+        1959
+      ],
+      "ramas": [
+        569,
+        602
+      ],
+      "archivos": [
+        {
+          "nombre": "servidor.js",
+          "lineas": 395,
+          "cubiertas": 362,
+          "sinCubrir": 33,
+          "ramasCubiertas": 121,
+          "ramasSinCubrir": 30,
+          "pct": 88.46153846153847
+        },
+        {
+          "nombre": "src/cybershield.js",
+          "lineas": 1564,
+          "cubiertas": 1559,
+          "sinCubrir": 5,
+          "ramasCubiertas": 448,
+          "ramasSinCubrir": 3,
+          "pct": 99.6029776674938
+        }
+      ],
+      "pruebas": {
+        "total": 161,
+        "superadas": 159,
+        "fallidas": 0,
+        "omitidas": 2
+      },
+      "localLineas": 98.06,
+      "localRamas": 94.51,
+      "localFunciones": 98.94
+    },
+    {
+      "id": 83328074,
+      "url": "https://coveralls.io/builds/83328074",
+      "run": "https://github.com/IBAGUE458/cybershield/actions/runs/46015625364",
+      "runId": "46015625364",
+      "commit": "c49ee9b868b54b71059d1a3ef055346bcd503733",
+      "mensaje": "Añadir insignias de GitHub Actions y Coveralls al README",
+      "fecha": "2026-11-27T14:27:50Z",
+      "rama": "main",
+      "pct": 97.09677419354838,
+      "cambio": -0.001,
+      "lineas": [
+        1868,
+        1914
+      ],
+      "ramas": [
+        540,
+        566
+      ],
+      "archivos": [
+        {
+          "nombre": "servidor.js",
+          "lineas": 350,
+          "cubiertas": 309,
+          "sinCubrir": 41,
+          "ramasCubiertas": 94,
+          "ramasSinCubrir": 23,
+          "pct": 86.29550321199143
+        },
+        {
+          "nombre": "src/cybershield.js",
+          "lineas": 1564,
+          "cubiertas": 1559,
+          "sinCubrir": 5,
+          "ramasCubiertas": 446,
+          "ramasSinCubrir": 3,
+          "pct": 99.60258320914059
+        }
+      ],
+      "pruebas": {
+        "total": 160,
+        "superadas": 158,
+        "fallidas": 0,
+        "omitidas": 2
+      },
+      "localLineas": 97.59,
+      "localRamas": 95.4,
+      "localFunciones": 98.93
+    },
+    {
+      "id": 83328006,
+      "url": "https://coveralls.io/builds/83328006",
+      "run": "https://github.com/IBAGUE458/cybershield/actions/runs/46014964954",
+      "runId": "46014964954",
+      "commit": "cdf4e7977f03e4c15c16eecad9bbc38a9a238360",
+      "mensaje": "Ocultar identificadores de la organización de Snyk en los resultados",
+      "fecha": "2026-11-27T14:23:37Z",
+      "rama": "main",
+      "pct": 97.09794437726723,
+      "cambio": 97.1,
+      "lineas": [
+        1868,
+        1914
+      ],
+      "ramas": [
+        541,
+        567
+      ],
+      "archivos": [
+        {
+          "nombre": "servidor.js",
+          "lineas": 350,
+          "cubiertas": 309,
+          "sinCubrir": 41,
+          "ramasCubiertas": 94,
+          "ramasSinCubrir": 23,
+          "pct": 86.29550321199143
+        },
+        {
+          "nombre": "src/cybershield.js",
+          "lineas": 1564,
+          "cubiertas": 1559,
+          "sinCubrir": 5,
+          "ramasCubiertas": 447,
+          "ramasSinCubrir": 3,
+          "pct": 99.60278053624627
+        }
+      ],
+      "pruebas": {
+        "total": 160,
+        "superadas": 158,
+        "fallidas": 0,
+        "omitidas": 2
+      },
+      "localLineas": 97.59,
+      "localRamas": 95.41,
+      "localFunciones": 98.93
+    }
+  ],
+  "fallida": {
+    "runId": "46013880657",
+    "run": "https://github.com/IBAGUE458/cybershield/actions/runs/46013880657",
+    "commit": "8e6d658",
+    "mensaje": "CyberShield: escape room de ciberseguridad con pruebas, seguridad y cobertura",
+    "fecha": "2026-11-27T14:12:55Z",
+    "motivo": "Repository IBAGUE458/cybershield is private. Private repositories need a Coveralls subscription for the IBAGUE458 organization…"
+  }
+}
